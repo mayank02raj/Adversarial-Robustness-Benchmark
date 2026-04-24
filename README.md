@@ -1,6 +1,6 @@
 # Adversarial Robustness Benchmark (ARB)
 
-[![CI](https://github.com/yourusername/adversarial-robustness-benchmark/actions/workflows/ci.yml/badge.svg)](https://github.com/yourusername/adversarial-robustness-benchmark/actions)
+[![CI](https://github.com/mayank02raj/adversarial-robustness-benchmark/actions/workflows/ci.yml/badge.svg)](https://github.com/yourusername/adversarial-robustness-benchmark/actions)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![codecov](https://codecov.io/gh/yourusername/adversarial-robustness-benchmark/branch/main/graph/badge.svg)](https://codecov.io/gh/yourusername/adversarial-robustness-benchmark)
